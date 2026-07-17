@@ -9,7 +9,6 @@
 > real content today has no C2PA metadata at all — absence is never
 > treated as evidence of anything.**
 
-CLI tool. No web deploy (Render is full at 25/25 — see portfolio CLAUDE.md).
 
 ---
 
